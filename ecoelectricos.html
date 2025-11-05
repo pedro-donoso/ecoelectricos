@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO-ELECTRÓNICOS - Gestión de Reciclaje</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ECO-ELECTRÓNICOS</h1>
+            <p>Sistema de Gestión de Reciclaje Electrónico</p>
+        </header>
+        
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#agendar">Agendar Retiro</a>
+            <a href="#historial">Historial</a>
+        </nav>
+        
+        <section id="inicio">
+            <h2>Bienvenido a ECO-ELECTRÓNICOS</h2>
+            <p>Somos una empresa dedicada al reciclaje responsable de artículos electrónicos. Ayudamos a reducir la contaminación electrónica mediante retiros programados y procesamiento especializado.</p>
+        </section>
+        
+        <section id="agendar">
+            <h2>Agendar Retiro de Artículos Electrónicos</h2>
+            <form id="formRetiro">
+                <div>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div>
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="full-width">
+                    <label for="direccion">Dirección de retiro:</label>
+                    <textarea id="direccion" name="direccion" rows="3" required></textarea>
+                </div>
+                <div>
+                    <label for="fecha">Fecha preferida de retiro:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="full-width">
+                    <label>Artículos a reciclar:</label>
+                    <div>
+                        <input type="checkbox" id="laptop" name="articulos" value="Laptop">
+                        <label for="laptop">Laptop</label>
+                        
+                        <input type="checkbox" id="telefono" name="articulos" value="Teléfono">
+                        <label for="telefono">Teléfono</label>
+                        
+                        <input type="checkbox" id="tablet" name="articulos" value="Tablet">
+                        <label for="tablet">Tablet</label>
+                        
+                        <input type="checkbox" id="monitor" name="articulos" value="Monitor">
+                        <label for="monitor">Monitor</label>
+                        
+                        <input type="checkbox" id="otros" name="articulos" value="Otros">
+                        <label for="otros">Otros</label>
+                    </div>
+                </div>
+                <div class="full-width">
+                    <button type="submit">Solicitar Retiro</button>
+                </div>
+            </form>
+        </section>
+        
+        <section id="historial">
+            <h2>Registros de Reciclajes Realizados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Solicitud</th>
+                        <th>Cliente</th>
+                        <th>Fecha Retiro</th>
+                        <th>Artículos</th>
+                        <th>Peso Total (kg)</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SR-001</td>
+                        <td>María González</td>
+                        <td>2023-10-15</td>
+                        <td>Laptop, Teléfono</td>
+                        <td>4.5</td>
+                        <td>Completado</td>
+                    </tr>
+                    <tr>
+                        <td>SR-002</td>
+                        <td>Carlos López</td>
+                        <td>2023-10-18</td>
+                        <td>Monitor, Tablet</td>
+                        <td>8.2</td>
+                        <td>Completado</td>
+                    </tr>
+                    <tr>
+                        <td>SR-003</td>
+                        <td>Ana Martínez</td>
+                        <td>2023-10-22</td>
+                        <td>Teléfono, Tablet</td>
+                        <td>2.1</td>
+                        <td>Programado</td>
+                    </tr>
+                    <tr>
+                        <td>SR-004</td>
+                        <td>Roberto Silva</td>
+                        <td>2023-10-25</td>
+                        <td>Laptop, Monitor</td>
+                        <td>12.8</td>
+                        <td>Pendiente</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+    
+    <script>
+        document.getElementById('formRetiro').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Solicitud de retiro enviada correctamente. Nos contactaremos pronto para confirmar.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
